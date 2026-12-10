@@ -179,8 +179,8 @@ importers:
         specifier: ^0.2.0
         version: 0.2.6
       '@kinde/jwt-validator':
-        specifier: 0.4.5
-        version: 0.4.5
+        specifier: 0.5.0
+        version: 0.5.0
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
@@ -246,8 +246,8 @@ packages:
   '@kinde/jwt-decoder@0.2.6':
     resolution: {integrity: sha512-DJIkhTdt6JWKSj+lO2IIHxUmRMJfbhQ8Jyr4rvhgF4GVO9wA+9L1t/aGHpBQjp8NiTAjs/4cavP+iXO/n+o+JQ==}
 
-  '@kinde/jwt-validator@0.4.5':
-    resolution: {integrity: sha512-oXrLhl4bYUv8TPiKthh23IC6XM5j0paIeKnCpSpHyKLOIowFQhkCx1oml8BZcpEdgn0qo4sIIESReKpp/mLJIA==}
+  '@kinde/jwt-validator@0.5.0':
+    resolution: {integrity: sha512-h7YdLHEFcHf/+2Rh2fS7qI4cW5L6P6dcHVWF1cFZunHhLn/f/QDy9qRW83IBEFD0bRd9HEs/MSNrmBrNnYq95A==}
 
   '@oxc-project/types@0.154.0':
     resolution: {integrity: sha512-KYOUGQFlLWR+s4QMV2Q9ko38TZm7EdO87Qm7rvZLqk/webse/cDjtyxKhg/47l0byCbs/k46LT8qc4PKjAikzA==}
@@ -863,7 +863,7 @@ snapshots:
 
   '@kinde/jwt-decoder@0.2.6': {}
 
-  '@kinde/jwt-validator@0.4.5':
+  '@kinde/jwt-validator@0.5.0':
     dependencies:
       '@kinde/jwt-decoder': 0.2.6
       jsrsasign: 11.1.3

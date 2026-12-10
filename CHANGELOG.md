@@ -1,8 +1,30 @@
 # Changelog
 
-## 1.3.2...main
+## 1.3.4
 
-[compare changes](https://github.com/kinde-oss/webhook/compare/1.3.2...main)
+[compare changes](https://github.com/kinde-oss/webhook/compare/1.3.3...1.3.4)
+
+### 🩹 Fixes
+
+- **deps:** Update dependency @kinde/jwt-validator to v0.5.0 ([69f5b6e](https://github.com/kinde-oss/webhook/commit/69f5b6e))
+
+### 🏡 Chore
+
+- **deps:** Update dependency @kinde/jwt-decoder to v0.2.7 ([f7b2363](https://github.com/kinde-oss/webhook/commit/f7b2363))
+- **deps:** Update dependency vite to v8.4.1 ([378f661](https://github.com/kinde-oss/webhook/commit/378f661))
+- **deps:** Update dependency vite-plugin-dts to v5.1.2 ([6840834](https://github.com/kinde-oss/webhook/commit/6840834))
+- **deps:** Update vitest monorepo to v5.1.2 ([eea65b4](https://github.com/kinde-oss/webhook/commit/eea65b4))
+- **deps:** Update dependency prettier to v3.10.1 ([814d7a2](https://github.com/kinde-oss/webhook/commit/814d7a2))
+- **deps:** Update dependency @types/node to v24.19.4 ([fd53d52](https://github.com/kinde-oss/webhook/commit/fd53d52))
+- **deps:** Update pnpm to v12.26.0 ([ed16089](https://github.com/kinde-oss/webhook/commit/ed16089))
+
+### ❤️ Contributors
+
+- renovate[bot] ([@renovate](https://github.com/apps/renovate))
+
+## 1.3.3
+
+[compare changes](https://github.com/kinde-oss/webhook/compare/1.3.2...1.3.3)
 
 ### 🩹 Fixes
 
